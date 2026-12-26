@@ -1,1 +1,1 @@
-# onepieceweeklyjp.github.io
+# onepiece-weekly.github.io
